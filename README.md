@@ -6,6 +6,6 @@ It is plain HTML, CSS and JavaScript with no build step. To run it locally, serv
 
     npx serve .
 
-This is the first public piece of the odel-labs framework. The framework itself will follow here as it is released.
+This repository is the code behind the live studio site.
 
 It uses open-source work by other people, credited in full in `CREDITS.md`. Fonts are under the SIL Open Font License, with each licence in `fonts/`. The odel-labs name, logos, product marks, images and written copy are not covered by the code licence and remain all rights reserved.
