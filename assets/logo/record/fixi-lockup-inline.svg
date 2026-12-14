@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-1 7 211 86" width="211" height="86" fill="currentColor" role="img" aria-label="Fixi" xmlns:c2pa="http://c2pa.org/manifest">
+<title>Fixi</title>
+<g transform="translate(-10.5 0)">
+<path d="M22.25 8H89.5L67.25 31.5H22.25A11.75 11.75 0 0 1 22.25 8Z"></path>
+<path d="M22.25 40H72.5L50.25 63.5H34V80.25A11.75 11.75 0 0 1 10.5 80.25V51.75Z"></path>
+<path d="M10.5 51.75A11.75 11.75 0 0 1 22.25 40H34V63.5H10.5Z"></path>
+</g>
+<g transform="translate(74.97 92) scale(0.1123 -0.1123)">
+<path transform="translate(0 0)" d="M138 598Q99 598 81 616Q63 635 63 662V682Q63 710 81 728Q99 746 138 746Q177 746 195 728Q213 710 213 682V662Q213 635 195 616Q177 598 138 598ZM74 0V522H202V0Z"></path>
+<path transform="translate(353.8 0)" d="M19 0 197 265 23 522H169L277 349H280L387 522H524L347 263L525 0H379L269 180H265L154 0Z"></path>
+<path transform="translate(976.6 0)" d="M138 598Q99 598 81 616Q63 635 63 662V682Q63 710 81 728Q99 746 138 746Q177 746 195 728Q213 710 213 682V662Q213 635 195 616Q177 598 138 598ZM74 0V522H202V0Z"></path>
+</g>
+</svg>

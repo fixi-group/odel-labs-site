@@ -1,0 +1,61 @@
+# odel-labs. Open to search and open to AI answer engines, by decision rather
+# than by leaving a wildcard to cover it.
+#
+# The crawlers below fall into 3 kinds and the distinction is the whole reason
+# they are named one at a time. Training crawlers feed a model. Search crawlers
+# build the retrieval index an assistant answers from. User agents fetch a page
+# live because somebody just asked a question about it. Blocking a training
+# crawler costs no citations. Blocking a search or user agent removes the studio
+# from AI answers entirely, which is the opposite of the point.
+#
+# Owner's decision, 16 August 2026: all 3 kinds are welcome. A model that has
+# never read the studio cannot recommend it.
+
+User-agent: *
+Allow: /
+Disallow: /assets/sheet.html
+Disallow: /assets/thumbnails/
+
+# ---- OpenAI ----
+User-agent: GPTBot
+User-agent: OAI-SearchBot
+User-agent: ChatGPT-User
+Allow: /
+Disallow: /assets/sheet.html
+Disallow: /assets/thumbnails/
+
+# ---- Anthropic ----
+User-agent: ClaudeBot
+User-agent: Claude-SearchBot
+User-agent: Claude-User
+Allow: /
+Disallow: /assets/sheet.html
+Disallow: /assets/thumbnails/
+
+# ---- Perplexity ----
+User-agent: PerplexityBot
+User-agent: Perplexity-User
+Allow: /
+Disallow: /assets/sheet.html
+Disallow: /assets/thumbnails/
+
+# ---- Google ----
+# Google-Extended governs Gemini and model training only. It has no bearing on
+# ranking in Google Search, which Googlebot handles under the wildcard above.
+User-agent: Google-Extended
+Allow: /
+Disallow: /assets/sheet.html
+Disallow: /assets/thumbnails/
+
+# ---- Microsoft ----
+User-agent: bingbot
+Allow: /
+Disallow: /assets/sheet.html
+Disallow: /assets/thumbnails/
+
+# No llms.txt here, and that is deliberate. As of August 2026 no major vendor
+# documents their production crawlers reading it, and Google has said plainly
+# that no Search system acts on it. A file nothing reads is a file that goes
+# stale and then misleads whoever finds it.
+
+Sitemap: https://www.odel-labs.com/sitemap.xml

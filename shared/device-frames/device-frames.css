@@ -1,0 +1,166 @@
+/* Generic device frames (laptop, phone, tablet) made from devices.css 0.2.0, for any page of this site. */
+/*! Devices.css v0.2.0 | MIT License | github.com/picturepan2/devices.css */
+/*
+MIT License
+
+Copyright (c) 2017 Yan Zhu
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+*/
+/* Changed from the original: made generic (no product's own details), renamed, the phone's screen made a phone's
+   390 by 844 viewport (9 to 19.5), and its reset applied to the frames' own parts only, so a screen's content keeps
+   its own layout. See README.md. */
+.device,
+.device::before,
+.device::after,
+.device > *,
+.device > *::before,
+.device > *::after,
+.device .device-frame > .device-screen {
+  box-sizing: border-box;
+  display: block;
+}
+
+.device {
+  position: relative;
+  transform: scale(1);
+  z-index: 1;
+}
+
+.device .device-frame {
+  z-index: 1;
+}
+
+.device .device-screen {
+  background-color: #000;
+  background-position: center center;
+  background-size: cover;
+  object-fit: cover;
+  position: relative;
+}
+
+.frame-laptop {
+  height: 407px;
+  width: 740px;
+}
+
+.frame-laptop .device-frame {
+  background: #0d0d0d;
+  border-radius: 20px;
+  box-shadow: inset 0 0 0 2px #c8cacb;
+  height: 393px;
+  margin: 0 auto;
+  padding: 9px;
+  position: relative;
+  width: 618px;
+}
+
+.frame-laptop .device-screen {
+  border: 2px solid #121212;
+  border-radius: 4px;
+  height: 375px;
+  width: 600px;
+}
+
+.frame-laptop .device-power {
+  background: radial-gradient(circle at center, #e2e3e4 85%, #c8cacb 100%);
+  border: solid #a0a3a7;
+  border-radius: 2px 2px 12px 12px;
+  border-width: 1px 2px 0 2px;
+  box-shadow: inset 0 -2px 8px 0 #6c7074;
+  height: 24px;
+  margin-top: -10px;
+  position: relative;
+  width: 740px;
+  z-index: 9;
+}
+
+.frame-laptop .device-power::before {
+  background: transparent;
+  border-radius: 0 0 3px 3px;
+  bottom: -2px;
+  box-shadow: -300px 0 #272727, 300px 0 #272727;
+  content: "";
+  height: 2px;
+  left: 50%;
+  margin-left: -20px;
+  position: absolute;
+  width: 40px;
+}
+
+.frame-laptop.finish-dark .device-frame {
+  box-shadow: inset 0 0 0 2px #767a7d;
+}
+
+.frame-laptop.finish-dark .device-power {
+  background: radial-gradient(circle at center, #83878a 85%, #767a7d 100%);
+  border-color: #454749;
+  box-shadow: inset 0 -2px 8px 0 #202121;
+}
+
+.frame-phone {
+  height: 882px;
+  width: 428px;
+}
+
+.frame-phone .device-frame {
+  background: #010101;
+  border: 1px solid #1b1721;
+  border-radius: 68px;
+  box-shadow: inset 0 0 4px 2px #c0b7cd, inset 0 0 0 6px #342c3f;
+  height: 882px;
+  padding: 19px;
+  width: 428px;
+}
+
+.frame-phone .device-screen {
+  border-radius: 49px;
+  height: 844px;
+  width: 390px;
+}
+
+.frame-phone.finish-dark .device-frame {
+  border-color: #5c5956;
+  box-shadow: inset 0 0 4px 2px white, inset 0 0 0 6px #76726f;
+}
+
+.frame-tablet {
+  height: 778px;
+  width: 560px;
+}
+
+.frame-tablet .device-frame {
+  background: #0d0d0d;
+  border-radius: 36px;
+  box-shadow: inset 0 0 0 1px #babdbf, inset 0 0 1px 3px #e2e3e4;
+  height: 778px;
+  padding: 27px;
+  width: 560px;
+}
+
+.frame-tablet .device-screen {
+  border: 2px solid #121212;
+  border-radius: 11px;
+  height: 724px;
+  width: 506px;
+}
+
+.frame-tablet.finish-dark .device-frame {
+  box-shadow: inset 0 0 0 1px #6a6d70, inset 0 0 1px 3px #83878a;
+}

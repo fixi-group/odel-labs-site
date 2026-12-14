@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128" role="img" aria-label="odel-labs">
+  <title>odel-labs</title>
+  
+  <rect width="128" height="128" fill="#FFFFFF"></rect>
+  <g transform="translate(25.5 19.5)">
+    <text x="0" y="31" fill="#0B0B0C" font-family="Jost, sans-serif" font-size="42" font-weight="400" letter-spacing="-0.5" textLength="76" lengthAdjust="spacingAndGlyphs">odel</text>
+    <rect x="0" y="40" width="76" height="3" fill="#0B0B0C"></rect>
+    <rect x="0" y="47" width="76" height="3" fill="#FF5A00"></rect>
+    <text x="0" y="89" fill="#0B0B0C" font-family="Jost, sans-serif" font-size="42" font-weight="400" letter-spacing="-0.5" textLength="69" lengthAdjust="spacingAndGlyphs">labs</text>
+  </g>
+</svg>

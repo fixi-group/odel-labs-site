@@ -1,0 +1,67 @@
+/* The CRM. Its own colours and its own screens, inside the shared frames in
+   styles.css. docs/SCREENS.md is the contract. Linked only from work/crm.html
+   and the CRM's card on the front page.
+
+   The screens are the app itself, photographed with invented data, not
+   drawn, and they are the portfolio's own files (portfolio/assets/), read
+   from where they are; scripts/check-studio-screens.mjs holds the match.
+   Where the portfolio has a capture for the day and one for the night, the
+   page's data-theme picks which shows, and the hidden one is display: none,
+   so a lazy image in the other theme is never fetched. Where it has the day
+   only (the Today captures, design lock L4a), the frame keeps the day's
+   colours in the night view too, so its bars run into the capture. */
+
+/* ---- Theme, day ----
+   Read off the light screenshots: the app's chrome is --sys-bg, so the status
+   bar and the strip under the tab bar run into the app's own header and foot;
+   its working ground is --sys-surface, which the window's toolbar takes. */
+[data-system="crm"] {
+  --sys-bg: #FAF9F5;
+  --sys-surface: #EDE9DF;
+  --sys-ink: #08191F;
+  --sys-muted: #6B6559;
+  --sys-line: #D6CFBD;
+  --sys-accent: #0F2F3D;
+  --sys-on-accent: #FAF9F5;
+}
+
+/* ---- Theme, night. The app's own deep teal, read off the dark screenshots. ---- */
+[data-theme="dark"] [data-system="crm"] {
+  --sys-bg: #0C2833;
+  --sys-surface: #0F2F3D;
+  --sys-ink: #FAF9F5;
+  --sys-muted: #B9D0D8;
+  --sys-line: #324952;
+  --sys-accent: #7FA8B5;
+  --sys-on-accent: #0C2833;
+}
+
+/* ---- Screens ---- */
+[data-system="crm"] .crm-shot { display: block; width: 100%; height: auto; }
+[data-system="crm"] .crm-shot--night { display: none; }
+[data-theme="dark"] [data-system="crm"] .crm-shot--day { display: none; }
+[data-theme="dark"] [data-system="crm"] .crm-shot--night { display: block; }
+
+/* A frame holding a day-only capture keeps the day's colours at night. */
+[data-theme="dark"] [data-system="crm"].crm-day {
+  --sys-bg: #FAF9F5;
+  --sys-surface: #EDE9DF;
+  --sys-ink: #08191F;
+  --sys-muted: #6B6559;
+  --sys-line: #D6CFBD;
+  --sys-accent: #0F2F3D;
+  --sys-on-accent: #FAF9F5;
+}
+
+/* The front page's plate: the top left of the desktop Today, at the window's
+   own scale, 800 by 600 of its 1280 by 800 points. */
+[data-system="crm"] .crm-shot.crm-shot--crop { width: calc(1280 * var(--u)); max-width: none; }
+
+/* Filed names. The portfolio leaves out rows 484 to 708 of the 764 point
+   capture (its second entry names other firms) and shows the screen's own
+   ground there, keeping the tab bar where the app put it. The same rows are
+   left out here, by clipping, and the app's working ground shows through. */
+[data-system="crm"] .crm-filed { flex: none; background: var(--sys-surface); }
+[data-system="crm"] .crm-filed .crm-shot {
+  clip-path: polygon(0 0, 100% 0, 100% calc(484 / 764 * 100%), 0 calc(484 / 764 * 100%), 0 calc(708 / 764 * 100%), 100% calc(708 / 764 * 100%), 100% 100%, 0 100%);
+}

@@ -1,0 +1,32 @@
+/* The client portal. Its own screens, inside the shared frames in styles.css.
+   docs/SCREENS.md is the contract. Linked only from studio.html, the one page
+   the portal's screens stand on.
+
+   The screens are the portfolio's own captures of the portal
+   (portfolio/assets/portal-*), read from where they are, with a sample client
+   and sample slides; scripts/check-studio-screens.mjs holds the match. They
+   exist in the day only and their ground is white, so the frame takes the
+   page's own day values, in the day and at night, and no colour of its own. */
+
+/* ---- Theme, day ---- */
+[data-system="portal"] {
+  --sys-bg: var(--paper-day);
+  --sys-surface: var(--fill-day);
+  --sys-ink: var(--ink-day);
+  --sys-muted: var(--grey-day);
+  --sys-line: var(--rule-day);
+}
+
+/* ---- Theme, night: the same, because the captures are the day's ---- */
+[data-theme="dark"] [data-system="portal"] {
+  --sys-bg: var(--paper-day);
+  --sys-surface: var(--fill-day);
+  --sys-ink: var(--ink-day);
+  --sys-muted: var(--grey-day);
+  --sys-line: var(--rule-day);
+}
+
+/* ---- Screens ----
+   A phone capture is 393 by 659 points, the page above the phone browser's
+   own bar; the 139 points under it are the page's white ground. */
+[data-system="portal"] .portal-shot { display: block; width: 100%; height: auto; }
